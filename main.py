@@ -14,7 +14,7 @@ bot = telebot.TeleBot(API_TOKEN, threaded=True, num_threads=25)
 
 ADMIN_KEY = "Eshu2005aru"
 GROUP_ID = -1003746627836 
-VERIFY_CHANNEL_ID = -1003786586918
+VERIFY_CHANNEL_ID = -1004482565737
 
 # ===== 1. DATABASE SYSTEM =====
 DB_NAME = "quiz_pro_data.db"
