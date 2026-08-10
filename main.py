@@ -13,7 +13,7 @@ API_TOKEN = os.getenv("BOT_TOKEN")
 bot = telebot.TeleBot(API_TOKEN, threaded=True, num_threads=25)
 
 ADMIN_KEY = "Eshu2005aru"
-GROUP_ID = -1003746627836 
+GROUP_ID = -1004482565737
 VERIFY_CHANNEL_ID = -1003786586918
 
 # ===== 1. DATABASE SYSTEM =====
